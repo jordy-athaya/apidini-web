@@ -1,0 +1,222 @@
+i,j,province,lat,lon,cell_id
+-6,203,Jambi,-2.6201,101.8752,JA-01
+-5,202,Jambi,-2.2003,101.4022,JA-02
+-5,203,Jambi,-2.2074,101.75,JA-03
+-5,204,Jambi,-2.25,102.25,JA-04
+-5,205,Jambi,-2.155,102.75,JA-05
+-5,206,Jambi,-2.1788,103.0982,JA-06
+-4,202,Jambi,-1.8355,101.3144,JA-07
+-4,203,Jambi,-1.8336,101.75,JA-08
+-4,204,Jambi,-1.75,102.25,JA-09
+-4,205,Jambi,-1.75,102.75,JA-10
+-4,206,Jambi,-1.75,103.25,JA-11
+-4,207,Jambi,-1.7494,103.681,JA-12
+-3,203,Jambi,-1.2513,101.8533,JA-13
+-3,204,Jambi,-1.2924,102.25,JA-14
+-3,205,Jambi,-1.3102,102.75,JA-15
+-3,206,Jambi,-1.25,103.25,JA-16
+-3,207,Jambi,-1.2944,103.75,JA-17
+-3,208,Jambi,-1.2443,104.2017,JA-18
+-2,207,Jambi,-0.9196,103.5748,JA-19
+-6,220,Kalimantan Barat,-2.7507,110.3709,KB-01
+-6,221,Kalimantan Barat,-2.6612,110.75,KB-02
+-5,220,Kalimantan Barat,-2.2494,110.3007,KB-03
+-5,221,Kalimantan Barat,-2.25,110.75,KB-04
+-4,220,Kalimantan Barat,-1.8084,110.25,KB-05
+-4,221,Kalimantan Barat,-1.7633,110.75,KB-06
+-3,219,Kalimantan Barat,-1.1557,109.6302,KB-07
+-3,220,Kalimantan Barat,-1.1385,110.25,KB-08
+-3,221,Kalimantan Barat,-1.25,110.75,KB-09
+-3,222,Kalimantan Barat,-1.2504,111.2018,KB-10
+-2,218,Kalimantan Barat,-0.7991,109.3694,KB-11
+-2,219,Kalimantan Barat,-0.8102,109.75,KB-12
+-2,220,Kalimantan Barat,-0.75,110.25,KB-13
+-2,221,Kalimantan Barat,-0.75,110.75,KB-14
+-2,222,Kalimantan Barat,-0.75,111.25,KB-15
+-2,223,Kalimantan Barat,-0.6366,111.75,KB-16
+-1,218,Kalimantan Barat,-0.2387,109.2768,KB-17
+-1,219,Kalimantan Barat,-0.25,109.75,KB-18
+-1,220,Kalimantan Barat,-0.25,110.25,KB-19
+-1,221,Kalimantan Barat,-0.25,110.75,KB-20
+-1,222,Kalimantan Barat,-0.25,111.25,KB-21
+-1,223,Kalimantan Barat,-0.25,111.75,KB-22
+-1,224,Kalimantan Barat,-0.25,112.25,KB-23
+-1,225,Kalimantan Barat,-0.2438,112.75,KB-24
+-1,226,Kalimantan Barat,-0.2494,113.1401,KB-25
+0,218,Kalimantan Barat,0.2526,109.2909,KB-26
+0,219,Kalimantan Barat,0.25,109.75,KB-27
+0,220,Kalimantan Barat,0.25,110.25,KB-28
+0,221,Kalimantan Barat,0.25,110.75,KB-29
+0,222,Kalimantan Barat,0.25,111.25,KB-30
+0,223,Kalimantan Barat,0.25,111.75,KB-31
+0,224,Kalimantan Barat,0.25,112.25,KB-32
+0,225,Kalimantan Barat,0.25,112.75,KB-33
+0,226,Kalimantan Barat,0.2508,113.1422,KB-34
+1,217,Kalimantan Barat,0.7443,108.9414,KB-35
+1,218,Kalimantan Barat,0.75,109.25,KB-36
+1,219,Kalimantan Barat,0.75,109.75,KB-37
+1,220,Kalimantan Barat,0.6872,110.25,KB-38
+1,221,Kalimantan Barat,0.6769,110.75,KB-39
+1,222,Kalimantan Barat,0.75,111.25,KB-40
+1,223,Kalimantan Barat,0.7244,111.75,KB-41
+1,224,Kalimantan Barat,0.75,112.25,KB-42
+1,225,Kalimantan Barat,0.75,112.75,KB-43
+1,226,Kalimantan Barat,0.75,113.25,KB-44
+1,227,Kalimantan Barat,0.75,113.6982,KB-45
+2,218,Kalimantan Barat,1.265,109.25,KB-46
+2,219,Kalimantan Barat,1.147,109.75,KB-47
+2,220,Kalimantan Barat,1.1488,110.1064,KB-48
+2,224,Kalimantan Barat,1.2501,112.3295,KB-49
+2,225,Kalimantan Barat,1.2031,112.75,KB-50
+2,226,Kalimantan Barat,1.1417,113.25,KB-51
+2,227,Kalimantan Barat,1.2252,113.8328,KB-52
+2,228,Kalimantan Barat,1.2994,114.073,KB-53
+3,218,Kalimantan Barat,1.7471,109.3941,KB-54
+3,219,Kalimantan Barat,1.7494,109.5892,KB-55
+3,225,Kalimantan Barat,1.5447,112.6501,KB-56
+-9,229,Kalimantan Selatan,-4.0896,114.7436,KS-01
+-8,229,Kalimantan Selatan,-3.7609,114.8047,KS-02
+-8,230,Kalimantan Selatan,-3.6544,115.25,KS-03
+-8,231,Kalimantan Selatan,-3.6544,115.6505,KS-04
+-8,232,Kalimantan Selatan,-3.7508,116.1823,KS-05
+-7,229,Kalimantan Selatan,-3.25,114.75,KS-06
+-7,230,Kalimantan Selatan,-3.25,115.25,KS-07
+-7,231,Kalimantan Selatan,-3.25,115.75,KS-08
+-7,232,Kalimantan Selatan,-3.2495,116.0885,KS-09
+-6,229,Kalimantan Selatan,-2.7504,114.8355,KS-10
+-6,230,Kalimantan Selatan,-2.75,115.25,KS-11
+-6,231,Kalimantan Selatan,-2.75,115.75,KS-12
+-6,232,Kalimantan Selatan,-2.7501,116.1798,KS-13
+-5,230,Kalimantan Selatan,-2.2486,115.3477,KS-14
+-5,231,Kalimantan Selatan,-2.2494,115.6548,KS-15
+-5,232,Kalimantan Selatan,-2.446,116.25,KS-16
+-4,231,Kalimantan Selatan,-1.7504,115.6008,KS-17
+-7,223,Kalimantan Tengah,-3.2266,111.9014,KT-01
+-7,224,Kalimantan Tengah,-3.1551,112.25,KT-02
+-7,225,Kalimantan Tengah,-3.2221,112.7212,KT-03
+-7,226,Kalimantan Tengah,-3.1397,113.3706,KT-04
+-7,227,Kalimantan Tengah,-3.2365,113.8123,KT-05
+-7,228,Kalimantan Tengah,-3.2282,114.2069,KT-06
+-6,222,Kalimantan Tengah,-2.749,111.3187,KT-07
+-6,223,Kalimantan Tengah,-2.6753,111.75,KT-08
+-6,224,Kalimantan Tengah,-2.75,112.25,KT-09
+-6,225,Kalimantan Tengah,-2.75,112.75,KT-10
+-6,226,Kalimantan Tengah,-2.7368,113.25,KT-11
+-6,227,Kalimantan Tengah,-2.75,113.75,KT-12
+-6,228,Kalimantan Tengah,-2.7477,114.25,KT-13
+-5,222,Kalimantan Tengah,-2.2488,111.267,KT-14
+-5,223,Kalimantan Tengah,-2.25,111.75,KT-15
+-5,224,Kalimantan Tengah,-2.25,112.25,KT-16
+-5,225,Kalimantan Tengah,-2.25,112.75,KT-17
+-5,226,Kalimantan Tengah,-2.25,113.25,KT-18
+-5,227,Kalimantan Tengah,-2.25,113.75,KT-19
+-5,228,Kalimantan Tengah,-2.25,114.25,KT-20
+-5,229,Kalimantan Tengah,-2.1948,114.75,KT-21
+-4,222,Kalimantan Tengah,-1.75,111.2574,KT-22
+-4,223,Kalimantan Tengah,-1.75,111.75,KT-23
+-4,224,Kalimantan Tengah,-1.75,112.25,KT-24
+-4,225,Kalimantan Tengah,-1.75,112.75,KT-25
+-4,226,Kalimantan Tengah,-1.75,113.25,KT-26
+-4,227,Kalimantan Tengah,-1.75,113.75,KT-27
+-4,228,Kalimantan Tengah,-1.75,114.25,KT-28
+-4,229,Kalimantan Tengah,-1.75,114.75,KT-29
+-4,230,Kalimantan Tengah,-1.7493,115.165,KT-30
+-3,223,Kalimantan Tengah,-1.3594,111.75,KT-31
+-3,224,Kalimantan Tengah,-1.25,112.25,KT-32
+-3,225,Kalimantan Tengah,-1.25,112.75,KT-33
+-3,226,Kalimantan Tengah,-1.25,113.25,KT-34
+-3,227,Kalimantan Tengah,-1.25,113.75,KT-35
+-3,228,Kalimantan Tengah,-1.25,114.25,KT-36
+-3,229,Kalimantan Tengah,-1.25,114.75,KT-37
+-3,230,Kalimantan Tengah,-1.2115,115.25,KT-38
+-3,231,Kalimantan Tengah,-1.2162,115.6407,KT-39
+-2,224,Kalimantan Tengah,-0.8998,112.25,KT-40
+-2,225,Kalimantan Tengah,-0.8498,112.75,KT-41
+-2,226,Kalimantan Tengah,-0.7533,113.25,KT-42
+-2,227,Kalimantan Tengah,-0.75,113.75,KT-43
+-2,228,Kalimantan Tengah,-0.75,114.25,KT-44
+-2,229,Kalimantan Tengah,-0.75,114.75,KT-45
+-2,230,Kalimantan Tengah,-0.755,115.1839,KT-46
+-1,227,Kalimantan Tengah,-0.25,113.75,KT-47
+-1,228,Kalimantan Tengah,-0.25,114.25,KT-48
+-1,229,Kalimantan Tengah,-0.3447,114.75,KT-49
+-1,230,Kalimantan Tengah,-0.2658,115.1271,KT-50
+0,227,Kalimantan Tengah,0.1561,113.75,KT-51
+0,228,Kalimantan Tengah,0.2482,114.25,KT-52
+0,229,Kalimantan Tengah,0.249,114.6827,KT-53
+1,228,Kalimantan Tengah,0.6014,114.0752,KT-54
+1,229,Kalimantan Tengah,0.6471,114.8083,KT-55
+-2,202,Riau,-0.6538,101.4193,RI-01
+-2,203,Riau,-0.6539,101.75,RI-02
+-2,204,Riau,-0.6893,102.25,RI-03
+-2,205,Riau,-0.6327,102.75,RI-04
+-2,206,Riau,-0.648,103.2037,RI-05
+-1,201,Riau,-0.1864,100.8903,RI-06
+-1,202,Riau,-0.1593,101.25,RI-07
+-1,203,Riau,-0.25,101.75,RI-08
+-1,204,Riau,-0.25,102.25,RI-09
+-1,205,Riau,-0.25,102.75,RI-10
+-1,206,Riau,-0.3569,103.25,RI-11
+-1,207,Riau,-0.3512,103.608,RI-12
+0,201,Riau,0.2482,100.9099,RI-13
+0,202,Riau,0.25,101.25,RI-14
+0,203,Riau,0.25,101.75,RI-15
+0,204,Riau,0.25,102.25,RI-16
+0,205,Riau,0.25,102.75,RI-17
+0,206,Riau,0.2279,103.25,RI-18
+0,207,Riau,0.2236,103.6268,RI-19
+1,200,Riau,0.7447,100.3444,RI-20
+1,201,Riau,0.75,100.75,RI-21
+1,202,Riau,0.75,101.25,RI-22
+1,203,Riau,0.75,101.75,RI-23
+1,204,Riau,0.6265,102.25,RI-24
+1,205,Riau,0.8242,102.75,RI-25
+1,206,Riau,0.602,103.2229,RI-26
+2,200,Riau,1.2387,100.319,RI-27
+2,201,Riau,1.25,100.75,RI-28
+2,202,Riau,1.25,101.25,RI-29
+2,203,Riau,1.2336,101.75,RI-30
+2,204,Riau,1.2114,102.364,RI-31
+2,205,Riau,1.0811,102.83,RI-32
+3,200,Riau,1.7794,100.4458,RI-33
+3,201,Riau,1.7298,100.75,RI-34
+3,202,Riau,1.7516,101.1846,RI-35
+3,203,Riau,1.5838,101.6729,RI-36
+3,204,Riau,1.5551,102.148,RI-37
+4,200,Riau,2.2496,100.3752,RI-38
+4,201,Riau,2.1492,100.8907,RI-39
+4,202,Riau,2.1537,101.0742,RI-40
+-10,207,Sumatera Selatan,-4.7079,103.8495,SS-01
+-10,208,Sumatera Selatan,-4.7111,104.1565,SS-02
+-9,206,Sumatera Selatan,-4.1779,103.3416,SS-03
+-9,207,Sumatera Selatan,-4.1766,103.75,SS-04
+-9,208,Sumatera Selatan,-4.1441,104.25,SS-05
+-9,209,Sumatera Selatan,-4.0853,104.75,SS-06
+-9,211,Sumatera Selatan,-4.0822,105.7692,SS-07
+-8,205,Sumatera Selatan,-3.7492,102.8591,SS-08
+-8,206,Sumatera Selatan,-3.75,103.25,SS-09
+-8,207,Sumatera Selatan,-3.75,103.75,SS-10
+-8,208,Sumatera Selatan,-3.75,104.25,SS-11
+-8,209,Sumatera Selatan,-3.75,104.75,SS-12
+-8,210,Sumatera Selatan,-3.7516,105.1566,SS-13
+-8,211,Sumatera Selatan,-3.7471,105.686,SS-14
+-7,205,Sumatera Selatan,-3.1053,102.75,SS-15
+-7,206,Sumatera Selatan,-3.1863,103.25,SS-16
+-7,207,Sumatera Selatan,-3.25,103.75,SS-17
+-7,208,Sumatera Selatan,-3.25,104.25,SS-18
+-7,209,Sumatera Selatan,-3.25,104.75,SS-19
+-7,210,Sumatera Selatan,-3.25,105.25,SS-20
+-7,211,Sumatera Selatan,-3.1523,105.75,SS-21
+-6,204,Sumatera Selatan,-2.8109,102.2968,SS-22
+-6,205,Sumatera Selatan,-2.8512,102.75,SS-23
+-6,206,Sumatera Selatan,-2.75,103.25,SS-24
+-6,207,Sumatera Selatan,-2.75,103.75,SS-25
+-6,208,Sumatera Selatan,-2.75,104.25,SS-26
+-6,209,Sumatera Selatan,-2.75,104.75,SS-27
+-6,210,Sumatera Selatan,-2.75,105.25,SS-28
+-6,211,Sumatera Selatan,-2.7654,105.6444,SS-29
+-5,207,Sumatera Selatan,-2.3375,103.75,SS-30
+-5,208,Sumatera Selatan,-2.25,104.25,SS-31
+-5,209,Sumatera Selatan,-2.2549,104.6605,SS-32
+-5,210,Sumatera Selatan,-2.4473,105.25,SS-33
+-4,208,Sumatera Selatan,-1.8024,104.25,SS-34

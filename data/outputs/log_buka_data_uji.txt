@@ -1,0 +1,2 @@
+2026-12-13 07:40 data uji dibuka
+2026-12-13 09:06 data uji dibuka (versi 2, kedua kalinya; ensemble LightGBM+KNN)
